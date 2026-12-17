@@ -1,3 +1,15 @@
+# Vecka 51 - rekommendation
+
+rekommendera = tipsa någon om något (verb)
+åsikt = något som jag tycker eller tänker
+ligger = beskriver var något finns
+en rekommendation = ett tips (substantiv)
+billig = kostar lite pengar
+dyr = kostar mycket pengar
+muntlig = berätta något, prata
+skriftlig = skriva något 
+
+
 # Vecka 44 - Hållbarhet
 
 På nätet = digitalt, på Internet
